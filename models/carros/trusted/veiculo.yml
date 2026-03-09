@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: veiculo
+    description: "Tabela trusted de veículos"
+
+    columns:
+      - name: id_veiculo
+        tests:
+          - not_null
+          - unique
+
+      - name: id_modelo
+        tests:
+          - not_null
+
+      - name: chassi
+        tests:
+          - not_null
+
+      - name: motorizacao
+      - name: transmissao
+      - name: ano
+      - name: dt_carga
+        tests:
+          - not_null

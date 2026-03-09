@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: ft_venda_incremental
+    description: "Tabela incremental de vendas usando merge no dbt."
+
+    columns:
+      - name: id_venda
+        tests:
+          - not_null
+          - unique
+
+      - name: data_venda
+        tests:
+          - not_null

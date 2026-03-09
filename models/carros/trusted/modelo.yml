@@ -1,0 +1,25 @@
+version: 2
+
+models:
+  - name: modelo
+    description: "Tabela trusted de modelos"
+
+    columns:
+      - name: id_modelo
+        tests:
+          - not_null
+          - unique
+
+      - name: id_montadora
+        tests:
+          - not_null
+
+      - name: nome_modelo
+        tests:
+          - not_null
+
+      - name: tipo_modelo
+
+      - name: dt_carga
+        tests:
+          - not_null

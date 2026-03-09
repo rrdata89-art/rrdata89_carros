@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: venda
+    description: "Tabela trusted de vendas"
+
+    columns:
+      - name: id_venda
+        tests:
+          - not_null
+          - unique
+
+      - name: id_veiculo
+        tests:
+          - not_null
+
+      - name: id_peca
+        tests:
+          - not_null
+
+      - name: quantidade
+      - name: valor_venda
+      - name: data_venda
+      - name: dt_carga
+        tests:
+          - not_null

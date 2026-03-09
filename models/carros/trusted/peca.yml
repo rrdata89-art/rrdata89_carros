@@ -1,0 +1,21 @@
+version: 2
+
+models:
+  - name: peca
+    description: "Tabela trusted de peças"
+
+    columns:
+      - name: id_peca
+        tests:
+          - not_null
+          - unique
+
+      - name: nome_peca
+        tests:
+          - not_null
+
+      - name: categoria
+      - name: preco
+      - name: dt_carga
+        tests:
+          - not_null

@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: dm_peca
+    description: "Dimensão de peças"
+
+    columns:
+      - name: id_peca
+        tests:
+          - not_null
+          - unique

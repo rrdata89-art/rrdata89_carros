@@ -1,0 +1,21 @@
+version: 2
+
+models:
+  - name: montadora
+    description: "Tabela trusted de montadoras"
+
+    columns:
+      - name: id_montadora
+        tests:
+          - not_null
+          - unique
+
+      - name: nome_montadora
+        tests:
+          - not_null
+
+      - name: pais_origem
+
+      - name: dt_carga
+        tests:
+          - not_null

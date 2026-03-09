@@ -1,0 +1,10 @@
+version: 2
+
+models:
+  - name: ft_venda_peca
+    description: "Fato de vendas de peças"
+
+    columns:
+      - name: id_venda
+        tests:
+          - not_null
