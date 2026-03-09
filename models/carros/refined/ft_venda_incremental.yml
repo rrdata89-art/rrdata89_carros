@@ -9,7 +9,6 @@ models:
         tests:
           - not_null
           - unique
-
       - name: data_venda
         tests:
           - not_null
