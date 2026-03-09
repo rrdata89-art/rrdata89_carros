@@ -13,8 +13,7 @@ select
     v.data_venda,
     current_timestamp() as dt_processamento
 
-from {{ ref('venda') }} v
-
+from {{ ref('venda') }}
 {% if is_incremental() %}
 
 where v.data_venda >= (
